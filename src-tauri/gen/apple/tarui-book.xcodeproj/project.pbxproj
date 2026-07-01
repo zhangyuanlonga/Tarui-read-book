@@ -1,0 +1,460 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2112B600DEE4144AA396AE4C /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4BD3C9790212980DE9BF66AD /* UIKit.framework */; };
+		219612BA984B4ADCC76F1587 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C78EAF24BF72EFAA029A921C /* CoreGraphics.framework */; };
+		3AC7E4540C1E30C8BBD736BB /* libapp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = EA3DB8D9A69CFFDF3082F478 /* libapp.a */; };
+		43C5A39DAAFB6EDAF47C9381 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E3D9508E17A9D6CA606DCFCA /* Metal.framework */; };
+		4E03097FEF1B63289EB99EC9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 131D92F6F90653C0E1876EED /* Assets.xcassets */; };
+		4FC8EDC227BE839FAF257384 /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 47842128ECF829BC0C17BA45 /* main.mm */; };
+		57B02DF0EAE961AD1F54A5F3 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1654C6A08A59595241B6DD5 /* WebKit.framework */; };
+		74B719AF97ABFBE04E828E0F /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29A0796EF87AAC87BC2C50C0 /* Security.framework */; };
+		C3ECFA8C5BA5F174663C8ED4 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F8C1683106E4FE41206A7EC0 /* MetalKit.framework */; };
+		CB8C0807502CB4712302F9C4 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F05C646E2E3F1FD86389848B /* QuartzCore.framework */; };
+		FBB867C5A30BB81B997507B3 /* assets in Resources */ = {isa = PBXBuildFile; fileRef = E1EAEA2EBCBD3E6DFF2A098E /* assets */; };
+		FF20E1F5159C7EA3EF886039 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 547BECCE0280FA9845DAB956 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		001AD4670F46DCE7B3AAF157 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		131D92F6F90653C0E1876EED /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		29A0796EF87AAC87BC2C50C0 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		47842128ECF829BC0C17BA45 /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		4BD3C9790212980DE9BF66AD /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		547BECCE0280FA9845DAB956 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9B38F867F20044573E94E51B /* tarui-book_iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "tarui-book_iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FAECF462D4ABCD427F05394 /* bindings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = bindings.h; sourceTree = "<group>"; };
+		BA837A3F51C94ACCD8A28C0C /* lib.rs */ = {isa = PBXFileReference; path = lib.rs; sourceTree = "<group>"; };
+		C1654C6A08A59595241B6DD5 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		C78EAF24BF72EFAA029A921C /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		E1EAEA2EBCBD3E6DFF2A098E /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = SOURCE_ROOT; };
+		E3D9508E17A9D6CA606DCFCA /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		EA3DB8D9A69CFFDF3082F478 /* libapp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libapp.a; sourceTree = "<group>"; };
+		F05C646E2E3F1FD86389848B /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		F8C1683106E4FE41206A7EC0 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		FCA4F099AD9101D033DBCBA5 /* tarui-book_iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "tarui-book_iOS.entitlements"; sourceTree = "<group>"; };
+		FFD04C55CCA004C77163421F /* main.rs */ = {isa = PBXFileReference; path = main.rs; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E55C6197C046A5C453F8D74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AC7E4540C1E30C8BBD736BB /* libapp.a in Frameworks */,
+				219612BA984B4ADCC76F1587 /* CoreGraphics.framework in Frameworks */,
+				43C5A39DAAFB6EDAF47C9381 /* Metal.framework in Frameworks */,
+				C3ECFA8C5BA5F174663C8ED4 /* MetalKit.framework in Frameworks */,
+				CB8C0807502CB4712302F9C4 /* QuartzCore.framework in Frameworks */,
+				74B719AF97ABFBE04E828E0F /* Security.framework in Frameworks */,
+				2112B600DEE4144AA396AE4C /* UIKit.framework in Frameworks */,
+				57B02DF0EAE961AD1F54A5F3 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2E84510A21451A61E48938DE /* tarui-book_iOS */ = {
+			isa = PBXGroup;
+			children = (
+				001AD4670F46DCE7B3AAF157 /* Info.plist */,
+				FCA4F099AD9101D033DBCBA5 /* tarui-book_iOS.entitlements */,
+			);
+			path = "tarui-book_iOS";
+			sourceTree = "<group>";
+		};
+		45C970F6D461725DD66CCAAC /* tarui-book */ = {
+			isa = PBXGroup;
+			children = (
+				47842128ECF829BC0C17BA45 /* main.mm */,
+				B1AAD861A891F2B34CBD18C5 /* bindings */,
+			);
+			path = "tarui-book";
+			sourceTree = "<group>";
+		};
+		86E6EEB83BCCCF17B427E50A /* src */ = {
+			isa = PBXGroup;
+			children = (
+				BA837A3F51C94ACCD8A28C0C /* lib.rs */,
+				FFD04C55CCA004C77163421F /* main.rs */,
+			);
+			name = src;
+			path = ../../src;
+			sourceTree = "<group>";
+		};
+		B1AAD861A891F2B34CBD18C5 /* bindings */ = {
+			isa = PBXGroup;
+			children = (
+				9FAECF462D4ABCD427F05394 /* bindings.h */,
+			);
+			path = bindings;
+			sourceTree = "<group>";
+		};
+		CD995C8577F705BBC030600D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C78EAF24BF72EFAA029A921C /* CoreGraphics.framework */,
+				EA3DB8D9A69CFFDF3082F478 /* libapp.a */,
+				E3D9508E17A9D6CA606DCFCA /* Metal.framework */,
+				F8C1683106E4FE41206A7EC0 /* MetalKit.framework */,
+				F05C646E2E3F1FD86389848B /* QuartzCore.framework */,
+				29A0796EF87AAC87BC2C50C0 /* Security.framework */,
+				4BD3C9790212980DE9BF66AD /* UIKit.framework */,
+				C1654C6A08A59595241B6DD5 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D041EFDF53BA5912DA8184A7 /* Externals */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Externals;
+			sourceTree = "<group>";
+		};
+		D75198F92927BEFD513A6EE4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				45C970F6D461725DD66CCAAC /* tarui-book */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DDFB709CBE04C15029E287B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9B38F867F20044573E94E51B /* tarui-book_iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5472D445E5B16C783F6E150 = {
+			isa = PBXGroup;
+			children = (
+				E1EAEA2EBCBD3E6DFF2A098E /* assets */,
+				131D92F6F90653C0E1876EED /* Assets.xcassets */,
+				547BECCE0280FA9845DAB956 /* LaunchScreen.storyboard */,
+				D041EFDF53BA5912DA8184A7 /* Externals */,
+				D75198F92927BEFD513A6EE4 /* Sources */,
+				86E6EEB83BCCCF17B427E50A /* src */,
+				2E84510A21451A61E48938DE /* tarui-book_iOS */,
+				CD995C8577F705BBC030600D /* Frameworks */,
+				DDFB709CBE04C15029E287B1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69513264BF7C25C28F1F7B0A /* tarui-book_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96A42606BFE8BDFD4BA0A357 /* Build configuration list for PBXNativeTarget "tarui-book_iOS" */;
+			buildPhases = (
+				D1D11A36EB1A5EEF84AACC93 /* Build Rust Code */,
+				A3BE31CAFB6797BF3F248D8F /* Sources */,
+				0C29751CF17A3A8FFB0131E6 /* Resources */,
+				0E55C6197C046A5C453F8D74 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "tarui-book_iOS";
+			packageProductDependencies = (
+			);
+			productName = "tarui-book_iOS";
+			productReference = 9B38F867F20044573E94E51B /* tarui-book_iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		223956F6183DD0DFC20532C1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 4BE64926102D69BA97FA5801 /* Build configuration list for PBXProject "tarui-book" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F5472D445E5B16C783F6E150;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DDFB709CBE04C15029E287B1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69513264BF7C25C28F1F7B0A /* tarui-book_iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0C29751CF17A3A8FFB0131E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E03097FEF1B63289EB99EC9 /* Assets.xcassets in Resources */,
+				FF20E1F5159C7EA3EF886039 /* LaunchScreen.storyboard in Resources */,
+				FBB867C5A30BB81B997507B3 /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D1D11A36EB1A5EEF84AACC93 /* Build Rust Code */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build Rust Code";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Externals/x86_64/${CONFIGURATION}/libapp.a",
+				"$(SRCROOT)/Externals/arm64/${CONFIGURATION}/libapp.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "npm run -- tauri ios xcode-script -v --platform ${PLATFORM_DISPLAY_NAME:?} --sdk-root ${SDKROOT:?} --framework-search-paths \"${FRAMEWORK_SEARCH_PATHS:?}\" --header-search-paths \"${HEADER_SEARCH_PATHS:?}\" --gcc-preprocessor-definitions \"${GCC_PREPROCESSOR_DEFINITIONS:-}\" --configuration ${CONFIGURATION:?} ${FORCE_COLOR} ${ARCHS:?}";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A3BE31CAFB6797BF3F248D8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FC8EDC227BE839FAF257384 /* main.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		187CF9612EDF45ABD360C2C6 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = release;
+		};
+		55C8473FABD525EFC653B984 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "tarui-book_iOS/tarui-book_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "tarui-book_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sxyd.tarui;
+				PRODUCT_NAME = "tarui-book";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = release;
+		};
+		71D1B5FFE36C76898B76BCB0 /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "tarui-book_iOS/tarui-book_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "tarui-book_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sxyd.tarui;
+				PRODUCT_NAME = "tarui-book";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = debug;
+		};
+		9B96AE80A67458B0A88157A9 /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4BE64926102D69BA97FA5801 /* Build configuration list for PBXProject "tarui-book" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B96AE80A67458B0A88157A9 /* debug */,
+				187CF9612EDF45ABD360C2C6 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+		96A42606BFE8BDFD4BA0A357 /* Build configuration list for PBXNativeTarget "tarui-book_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71D1B5FFE36C76898B76BCB0 /* debug */,
+				55C8473FABD525EFC653B984 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 223956F6183DD0DFC20532C1 /* Project object */;
+}
